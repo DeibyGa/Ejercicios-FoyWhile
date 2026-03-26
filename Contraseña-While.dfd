@@ -1,0 +1,53 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+41
+'Crea una contraseña en numeros porfavor'
+5
+1
+10
+contraseña
+4
+1
+41
+'Ingrese la contraseña otra vez porfavor'
+6
+1
+1
+i
+27
+-10000000000000000000000000
+9
+1
+13
+i!=contraseña
+5
+1
+1
+i
+7
+0
+1
+12
+i=contraseña
+4
+1
+40
+'Incorrecta, repitala otra vez porfavor'
+13
+4
+1
+21
+'Contraseña correcta'
+13
+11
+4
+1
+12
+'Bienvenid@'
+1

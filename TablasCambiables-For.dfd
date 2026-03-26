@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+262
+'En este programa vas a escoger cualquier la tabla de multiplicar que quieras, y donde empieza y donde termina esta misma tabla. El primer numero que vas a ingresar es el de la tabla, el segundo numero sera donde empiza, y el tercero sera donde termine la tabla'
+5
+1
+5
+i,j,k
+8
+1
+1
+l
+1
+1
+j
+1
+1
+k
+1
+1
+1
+4
+1
+19
+i,' x ',l,' = ',i*l
+10
+1

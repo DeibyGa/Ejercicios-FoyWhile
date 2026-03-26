@@ -1,0 +1,60 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+108
+'Bienveni@, vamos a hacer un registro de los ingresos de las ventas hechos en el numero de dias que decidas'
+4
+1
+46
+'Dime el numero de dias que quieres registrar'
+5
+1
+4
+dias
+6
+3
+1
+i
+1
+1
+5
+total
+1
+0
+5
+venta
+1
+0
+9
+1
+7
+i<=dias
+4
+1
+9
+'dia ', i
+5
+1
+5
+venta
+6
+2
+1
+i
+3
+i+1
+5
+total
+11
+total+venta
+11
+4
+1
+53
+'El total de los ',i-1,' dias vendido es de: $',total
+1
